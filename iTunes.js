@@ -1,7 +1,7 @@
 /*************************************
 
 项目名称：iTunes-系列解锁合集
-更新日期：2026-11-30
+更新日期：2026-12-02
 脚本作者：@ddm1023
 电报频道：https://t.me/ddm1023
 使用声明：⚠️仅供参考，🈲转载与售卖！
@@ -56,6 +56,7 @@ const bundle_id = ddm.receipt["bundle_id"] || ddm.receipt["Bundle_Id"];
 
 // ===== App列表 =====
 const list = {
+  'Graphionica': { tp: 'timea', hx: 'hxpda', id: "premium_year" },  //Graphionica:限时动态、拼版照片
   'RBrowser': { tp: 'timea', hx: 'hxpda', id: "com.mm.RBroswer.product11" }, //R浏览器-用户脚本扩展和多开页面(需试用)
   'com.risingcabbage.pro.camera': { tp: 'timeb', hx: 'hxpda', id: "com.risingcabbage.pro.camera.relensproforeverc" },  //ReLens大光圈单反相机&专业摄像机
   'DuanSheLi': { tp: 'timeb', hx: 'hxpda', id: "com.weizhizeyi.camera.lifetime" }, //相册断难舍
@@ -109,7 +110,6 @@ const list = {
   'YinzhangMaster': { tp: 'timeb', hx: 'hxpda', id: "com.xiaoqi.seal.forever" },  //印章大师
   'com.cuilingshi.flipclock': { tp: 'timeb', hx: 'hxpda', id: "FlipClockProVersion" },  //翻页时钟
   'com.maine.aifill': { tp: 'timeb', hx: 'hxpda', id: "com.maine.aifill.unlimited" },  //AI FILL-智能填充.换衣/换背景
-  'Graphionica': { tp: 'timea', hx: 'hxpda', id: "premium_year" },  //Graphionica
   'AIAssistant': { tp: 'timea', hx: 'hxpda', id: "AIchat_1w_7.99_trial" },  //AIAssistant
   'MonitorPlus': { tp: 'timeb', hx: 'hxpda', id: "com.unhonin.MonitorPlus.proversion" },  //Monitor+
   'MessageHold': { tp: 'timea', hx: 'hxpda', id: "com.messagehold.forever" },  //拦截盾
